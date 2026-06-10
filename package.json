@@ -1,0 +1,26 @@
+{
+  "name": "labarr-js-footer",
+  "version": "0.1.0",
+  "description": "Este módulo permite crear un pie de página dinámico, generado para aplicaciones JS con un año y un nombre actualizado",
+  "keywords": [
+    "footer"
+  ],
+  "homepage": "https://github.com/labarr39-web/labarr-js-footer#readme",
+  "bugs": {
+    "url": "https://github.com/labarr39-web/labarr-js-footer/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/labarr39-web/labarr-js-footer.git"
+  },
+  "license": "MIT",
+  "author": "Luis Alfredo Barrasa",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "moment": "^2.30.1"
+  }
+}
