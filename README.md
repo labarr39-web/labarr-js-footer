@@ -5,13 +5,13 @@
 Instalar con el siguiente comando:
 
 ```
-npm install --save devcamp-js-footer
+npm install --save labarr-js-footer
 ```
 
 Añadir el siguiente código a tu proyecto JavaScript:
 
 ```javascript
-import { footer } from 'devcamp-js-footer';
+import { footer } from 'labarr-js-footer';
 
 footer('Some Name');
 ```
